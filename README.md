@@ -79,7 +79,7 @@ source venv/bin/activate
 
 ### 3. Install dependencies
 ```bash
-pip install opencv-python mediapipe numpy pyttsx3
+pip install -r requirements.txt
 ```
 
 ### 4. Run the app
@@ -107,7 +107,10 @@ After **3 seconds** of no gesture, the full sentence is spoken aloud automatical
 
 ```
 sign-language-ai/
-├── sign_language_mvp.py      # Main application (single file)
+├── sign_language_mvp.py      # Webcam and speech application
+├── gestures/rules.py         # Landmark classification
+├── tests/test_rules.py       # Run python -m unittest discover -s tests
+├── requirements.txt
 ├── hand_landmarker.task      # Auto-downloaded on first run
 ├── .gitignore
 └── README.md
